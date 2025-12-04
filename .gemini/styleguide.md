@@ -11,10 +11,16 @@ Our project utilizes:
 
 ## General Coding Standards
 
-- Document properly why code do what it do.
-- Prefer well tested code.
-- Implement robust error boundaries and accessibility practices (a11y).
-- Apply proper internationalization (i18n) techniques.
+* **Readability:** Code should be easy to understand for all team members.
+* **Maintainability:** Code should be easy to modify and extend.
+* **Consistency:** Adhering to a consistent style across all projects improves
+  collaboration and reduces errors.
+* **Performance:** While readability is paramount, code should be efficient.
+* Follow upstream conventions unless stated differently
+* Document properly why code do what it do.
+* Prefer well tested code.
+* Implement robust error boundaries and accessibility practices (a11y).
+* Apply proper internationalization (i18n) techniques.
 
 ## TypeScript and React Best Practices
 
